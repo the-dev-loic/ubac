@@ -6,6 +6,10 @@
 <meta name="theme-color" content="#070b12">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="UBAC">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
 <title>UBAC</title>
 <meta name="description" content="Tiens quarante-neuf nuits dans un village des Alpes sans soleil, une lanterne à la main.">
 <meta property="og:title" content="UBAC">
@@ -18,5 +22,6 @@
 <body>
 <canvas id="c"></canvas><div id="hud"></div><div id="ui"></div><div id="fondu"></div>
 <script src="jeu.js"></script>
+<script>if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>
 </html>

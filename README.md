@@ -4,6 +4,8 @@ Quarante-neuf nuits, une lanterne, un village sans soleil. Jeu d'action 3D en so
 
 La partie est gardée dans le navigateur. Pour la changer d'appareil : Réglages, Exporter, puis Importer.
 
+Sur téléphone, « Sur l'écran d'accueil » l'installe en app ; elle marche ensuite hors ligne (`sw.js`).
+
 Licences des composants : [LICENCES.txt](LICENCES.txt).
 
 ## Canopée
